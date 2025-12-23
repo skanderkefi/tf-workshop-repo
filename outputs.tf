@@ -12,3 +12,7 @@ output "vpc_id" {
   value       = aws_vpc.main.id
   description = "VPC IP"
 }
+
+output "environment" {
+  value = "workshop-2"
+}
