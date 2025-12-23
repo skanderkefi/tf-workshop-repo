@@ -1,0 +1,13 @@
+# Terraform
+.terraform/
+*.tfstate
+*.tfstate.backup
+*.tfstate.*
+.terraform.lock.hcl
+
+# Terraform CLI config (optionnel)
+.terraformrc
+terraform.rc
+
+# Crash logs
+crash.log
